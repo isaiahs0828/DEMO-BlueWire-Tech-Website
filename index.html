@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueWire Tech</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="./index.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- *************** Navigation *************** -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="./index.html">
+                BlueWire Tech
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./shop.html">Shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./information.html">Information</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./newsletter.html">Newsletter</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- *************** Main Content *************** -->
+    <main>
+
+        <!-- ***** HERO ***** -->
+        <div class="container intro-container">
+            <header class="w-100">
+
+                <article class="intro-content">
+                    <h2>BlueWire Tech</h2>
+
+                    <p class="intro-title">
+                        <span class="typing">Function, with flair.</span>
+                    </p>
+
+                    <p>Tech accessories that perform well and look like you.</p>
+
+                    <a class="btn btn-neon" href="./shop.html">Find Your Style</a>
+                </article>
+
+                <figure class="intro-image">
+                    <img src="homepage.JPG" alt="Photo of fashionable girl in Windows Media Player">
+                </figure>
+
+            </header>
+        </div>
+
+        <!-- ***** SCROLLING TICKER ***** -->
+        <div class="ticker pixel" aria-hidden="true">
+            <div class="ticker-track">
+                <span>NEW DROPS &#10022; PHONE CASES &#10022; HEADPHONES &#10022; CHARGERS &#10022; LAPTOP COVERS &#10022; SCREEN PROTECTORS &#10022;</span>
+
+                <span>NEW DROPS &#10022; PHONE CASES &#10022; HEADPHONES &#10022; CHARGERS &#10022; LAPTOP COVERS &#10022; SCREEN PROTECTORS &#10022;</span>
+            </div>
+        </div>
+
+        <!-- ***** CAROUSEL ***** -->
+        <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="promo slide-one">
+                        <h3>Protect it. Style it.</h3>
+                        <p>Everyday protection that matches your fit.</p>
+                        <a class="btn btn-neon" href="./shop.html">Shop Phone Cases</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="promo slide-two">
+                        <h3>Sound you can wear.</h3>
+                        <p>Headphones and earbuds that complete the look.</p>
+                        <a class="btn btn-neon" href="./shop.html">Shop Headphones</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="promo slide-three">
+                        <h3>Power up in style.</h3>
+                        <p>Charging gear that looks as good as it works.</p>
+                        <a class="btn btn-neon" href="./shop.html">Shop Chargers</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Previous Slide -->
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#featuredCarousel" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <!-- Next Slide -->
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#featuredCarousel" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+        </div>
+
+        <!-- ***** POPULAR PRODUCTS ***** -->
+        <section id="product" class="products-section">
+            <div class="container">
+
+                <h2 class="section-title">Hot Products</h2>
+
+                <ul class="products-list">
+
+                    <li>
+                        <a class="content-card" href="#" data-bs-toggle="modal" data-bs-target="#phoneCaseModal" aria-label="View details for Phone Case">
+                            <img src="PhoneCase.jpeg" alt="Phone Case">
+                            <span>Phone Case</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="content-card" href="#" data-bs-toggle="modal" data-bs-target="#headphonesModal" aria-label="View details for Headphones">
+                            <img src="Headphones.jpeg" alt="Headphones">
+                            <span>Headphones</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="content-card" href="#" data-bs-toggle="modal" data-bs-target="#earbudsModal" aria-label="View details for Earbuds">
+                            <img src="Earbuds.jpeg" alt="Earbuds">
+                            <span>Earbuds</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="content-card" href="#" data-bs-toggle="modal" data-bs-target="#laptopCaseModal" aria-label="View details for Laptop Case">
+                            <img src="LaptopCase.jpeg" alt="Laptop Case">
+                            <span>Laptop Case</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="content-card" href="#" data-bs-toggle="modal" data-bs-target="#androidCaseModal" aria-label="View details for Android Phone Case">
+                            <img src="AndroidPhoneCase.jpeg" alt="Android Phone Case">
+                            <span>Android Phone Case</span>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- *************** Footer *************** -->
+    <footer class="footer">
+
+        <p class="pixel fs-4 mb-2">Function, with flair.</p>
+
+        <nav aria-label="Footer">
+            <a href="./index.html">Home</a>
+            <a href="./shop.html">Shop</a>
+            <a href="./information.html">Information</a>
+            <a href="./newsletter.html">Newsletter</a>
+        </nav>
+
+        <p class="mt-3 mb-0">&copy; 2026 BlueWire Tech</p>
+
+    </footer>
+
+    <!-- ***** PHONE CASE POPUP ***** -->
+    <div class="modal fade product-modal" id="phoneCaseModal" tabindex="-1" aria-labelledby="phoneCaseModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="pixel modal-kicker mb-1">BLUEWIRE PRODUCT FILE</p>
+                        <h2 class="modal-title" id="phoneCaseModalLabel">BlueWire Premium Phone Case</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <img src="PhoneCase.jpeg" class="product-modal-image" alt="Phone Case">
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="product-modal-price">Price coming soon</p>
+                            <p>Stylish protection for your phone with a clean, modern finish.</p>
+
+                            <h3 class="h5 pixel modal-feature-title">PRODUCT DETAILS</h3>
+
+                            <ul class="product-feature-list">
+                                <li>Shock-resistant protection</li>
+                                <li>Scratch-resistant finish</li>
+                                <li>Slim everyday design</li>
+                                <li>Premium look</li>
+                            </ul>
+
+                            <button type="button" class="btn btn-neon" data-bs-dismiss="modal">Back to products</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <span class="pixel">FUNCTION, WITH FLAIR.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ***** ANDROID PHONE CASE POPUP ***** -->
+    <div class="modal fade product-modal" id="androidCaseModal" tabindex="-1" aria-labelledby="androidCaseModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="pixel modal-kicker mb-1">BLUEWIRE PRODUCT FILE</p>
+                        <h2 class="modal-title" id="androidCaseModalLabel">Android Phone Case</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <img src="AndroidPhoneCase.jpeg" class="product-modal-image" alt="Android Phone Case">
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="product-modal-price">Price coming soon</p>
+                            <p>A protective case made to give your Android phone a little more personality.</p>
+
+                            <h3 class="h5 pixel modal-feature-title">PRODUCT DETAILS</h3>
+
+                            <ul class="product-feature-list">
+                                <li>Everyday phone protection</li>
+                                <li>Modern design</li>
+                                <li>Comfortable grip</li>
+                            </ul>
+
+                            <button type="button" class="btn btn-neon" data-bs-dismiss="modal">Back to products</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <span class="pixel">FUNCTION, WITH FLAIR.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ***** HEADPHONES POPUP ***** -->
+    <div class="modal fade product-modal" id="headphonesModal" tabindex="-1" aria-labelledby="headphonesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="pixel modal-kicker mb-1">BLUEWIRE PRODUCT FILE</p>
+                        <h2 class="modal-title" id="headphonesModalLabel">BlueWire Headphones</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <img src="Headphones.jpeg" class="product-modal-image" alt="Headphones">
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="product-modal-price">Price coming soon</p>
+                            <p>Headphones designed to bring your music into your everyday style.</p>
+
+                            <h3 class="h5 pixel modal-feature-title">PRODUCT DETAILS</h3>
+
+                            <ul class="product-feature-list">
+                                <li>Comfort-focused design</li>
+                                <li>Everyday listening</li>
+                                <li>Clean modern look</li>
+                            </ul>
+
+                            <button type="button" class="btn btn-neon" data-bs-dismiss="modal">Back to products</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <span class="pixel">FUNCTION, WITH FLAIR.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ***** EARBUDS POPUP ***** -->
+    <div class="modal fade product-modal" id="earbudsModal" tabindex="-1" aria-labelledby="earbudsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="pixel modal-kicker mb-1">BLUEWIRE PRODUCT FILE</p>
+                        <h2 class="modal-title" id="earbudsModalLabel">BlueWire Earbuds</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <img src="Earbuds.jpeg" class="product-modal-image" alt="Earbuds">
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="product-modal-price">Price coming soon</p>
+                            <p>Compact earbuds for listening on the go without giving up your style.</p>
+
+                            <h3 class="h5 pixel modal-feature-title">PRODUCT DETAILS</h3>
+
+                            <ul class="product-feature-list">
+                                <li>Compact design</li>
+                                <li>Easy everyday use</li>
+                                <li>Portable listening</li>
+                            </ul>
+
+                            <button type="button" class="btn btn-neon" data-bs-dismiss="modal">Back to products</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <span class="pixel">FUNCTION, WITH FLAIR.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ***** LAPTOP CASE POPUP ***** -->
+    <div class="modal fade product-modal" id="laptopCaseModal" tabindex="-1" aria-labelledby="laptopCaseModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="pixel modal-kicker mb-1">BLUEWIRE PRODUCT FILE</p>
+                        <h2 class="modal-title" id="laptopCaseModalLabel">Laptop Case</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <img src="LaptopCase.jpeg" class="product-modal-image" alt="Laptop Case">
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="product-modal-price">Price coming soon</p>
+                            <p>A simple cover that helps protect your laptop while keeping your setup looking clean.</p>
+
+                            <h3 class="h5 pixel modal-feature-title">PRODUCT DETAILS</h3>
+
+                            <ul class="product-feature-list">
+                                <li>Everyday laptop protection</li>
+                                <li>Minimal style</li>
+                                <li>Easy to carry</li>
+                            </ul>
+
+                            <button type="button" class="btn btn-neon" data-bs-dismiss="modal">Back to products</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <span class="pixel">FUNCTION, WITH FLAIR.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
